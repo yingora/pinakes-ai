@@ -26,7 +26,7 @@ RUN python -m pip install --upgrade pip \
     && python -m pip install "torch==${TORCH_VERSION}" --index-url https://download.pytorch.org/whl/cpu \
     && python -c 'import subprocess, sys, tomllib; p=tomllib.load(open("pyproject.toml", "rb"))["project"]; subprocess.check_call([sys.executable, "-m", "pip", "install", "--constraint", "deployment/constraints.txt", *p["dependencies"], *p["optional-dependencies"]["web"]])'
 
-COPY --chown=pinakes:pinakes README.md ./
+COPY --chown=pinakes:pinakes README.md LICENSE THIRD_PARTY_NOTICES.md ./
 COPY --chown=pinakes:pinakes src/ src/
 RUN python -m pip install --no-deps ".[web]"
 

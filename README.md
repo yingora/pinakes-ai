@@ -64,6 +64,8 @@ The chunk ceiling and overlap are measured in **characters**, not tokens. Index 
 Use a virtual environment; Python 3.12 is the deployment reference. Install Ollama separately and explicitly prepare the generation model:
 
 ```bash
+git clone https://github.com/yingora/pinakes-ai.git
+cd pinakes-ai
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -c deployment/constraints.txt '.[dev,web]'
@@ -147,7 +149,7 @@ To enable content-free metadata and usefulness ratings, set `PINAKES_INTERACTION
 - This is a single-deployment local application without authentication or document-level access control. Treat retrieved text as untrusted input; prompt instructions alone are not a complete prompt-injection defense.
 - Direct deployment dependencies are constrained; transitive dependencies are recorded in validation artifacts rather than fully locked across all platforms.
 - No YAGO dump, ontology store, internal Vault, real logs or raw historical evaluation outputs are supplied. Generic benchmark engines remain available for user-authorized datasets.
-- The showcase starts from a clean-root code candidate. Historical research branches are preserved as provenance, with their data confirmed synthetic by the maintainer. Publication is prepared separately from changing repository visibility; see [publication boundaries](docs/PUBLICATION-BOUNDARIES.md).
+- The showcase starts from a clean-root code candidate. Historical research branches remain in a separate private research repository, with their data confirmed synthetic by the maintainer; see [publication boundaries](docs/PUBLICATION-BOUNDARIES.md).
 - Third-party libraries and model weights retain their own terms; see [third-party notices](THIRD_PARTY_NOTICES.md). Model weights and upstream training datasets are not bundled here.
 
 The next research step is a held-out reranker comparison with frozen candidate pools and budgets, using rendered-context target retention, semantic evidence review, regression counts and warm/cold latency. Negative results are retained as research findings rather than promoted to production features.

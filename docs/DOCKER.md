@@ -31,7 +31,6 @@ ollama pull qwen3.5:4b
 Clone the repository, enter it, and create the local environment file:
 
 ```sh
-# Available only after the clean-root branch has been reviewed and pushed.
 git clone --single-branch --no-tags --branch main \
   https://github.com/yingora/pinakes-ai.git
 cd pinakes-ai
@@ -141,6 +140,6 @@ IPv6 service.
 
 Deployment note: fresh configuration retains ApplicationConfig defaults; container startup preserves saved hierarchy and coverage choices instead of forcing the historical demo profile.
 
-## Final-candidate validation (2026-11-09)
+## Showcase deployment validation (2026-11-09)
 
-The final Linux arm64 image built successfully with CPU-only PyTorch and passed the full 693-test suite (10 native-PowerShell skips), non-root import checks and Streamlit health checks. The validation container used a read-only fictional Vault, ephemeral state and host loopback port 18561. Production Compose continues to default to port 8501. Set `PINAKES_VAULT_KIND=demo` when using the fictional bundle. These are source-version validation observations, not a build of this newly neutralized candidate. Native Windows and x86_64 container execution remain unverified; see [validation](VALIDATION.md).
+A fresh Linux arm64 showcase image built successfully with CPU PyTorch, including project/third-party license notices. An isolated non-root container passed dependency and Streamlit health checks with the fictional Vault mounted read-only and host loopback port 18571. Production Compose defaults to port 8501. Set `PINAKES_VAULT_KIND=demo` for the fictional bundle. Container model downloads, x86_64 Docker execution and GPU deployment were not verified in this run; see [validation](VALIDATION.md).
