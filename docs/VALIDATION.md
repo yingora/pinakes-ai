@@ -36,3 +36,7 @@ Built a new Linux arm64 image from the showcase source, including project and th
 ## Remaining limits
 
 A full fresh-machine Windows installer/model-download/browser workflow and x86_64 Docker runtime remain manual validation tasks. Historical aggregate metrics are documented separately in RESEARCH-RESULTS.md and are not assigned to this corrected runtime. No weights, raw evaluation logs or private research metadata are distributed.
+
+## Windows fixture isolation fix
+
+A subsequent documentation/image-notice commit exposed a nondeterministic test fixture: the simulated child PID 4321 happened to belong to a real Windows runner process, so the unmocked fingerprint lookup returned a genuine creation timestamp. The launcher correctly persisted that timestamp, but the test expected no fingerprint (702 passed, one failed in Windows Python 3.11). The fake-process fixture now isolates fingerprint probes from host processes, and the launch test explicitly covers both missing and present fingerprints. Runtime process-ownership checks were retained unchanged. The corrected suite has one additional parameterized case; its exact-tip result is available in Actions.

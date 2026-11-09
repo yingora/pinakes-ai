@@ -112,6 +112,8 @@ def prepare_launch_test(
     monkeypatch.setattr(deployment, "start_ollama_if_available", lambda value: True)
     monkeypatch.setattr(deployment, "check_readiness", lambda *args, **kwargs: ready_status())
     monkeypatch.setattr(deployment, "_print_ready_checks", lambda status: None)
+    # Fake child PIDs must never probe unrelated processes on the CI host.
+    monkeypatch.setattr(deployment, "_process_fingerprint", lambda pid: None)
     monkeypatch.setattr(deployment.time, "sleep", lambda seconds: None)
 
 
@@ -497,13 +499,16 @@ def test_qwen_inventory_guard_prevents_repeated_pull() -> None:
     assert "# One last real probe avoids reporting failure on the poll boundary." in installer
 
 
+@pytest.mark.parametrize("fingerprint", [None, 123456])
 def test_streamlit_launches_once_when_port_is_free(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
+    fingerprint: int | None,
 ) -> None:
     root = tmp_path / "Pinakes"
     prepare_launch_test(monkeypatch, root)
     process = FakeStreamlitProcess()
+    monkeypatch.setattr(deployment, "_process_fingerprint", lambda pid: fingerprint)
     commands: list[list[str]] = []
     monkeypatch.setattr(deployment, "_port_in_use", lambda port: False)
     monkeypatch.setattr(deployment, "_port_owner_pid", lambda port: None)
@@ -526,12 +531,15 @@ def test_streamlit_launches_once_when_port_is_free(
     assert "--server.address=127.0.0.1" in commands[0]
     assert "--server.port=8501" in commands[0]
     record = json.loads(deployment._pid_path(root).read_text(encoding="utf-8"))
-    assert record == {
+    expected = {
         "schema_version": 1,
         "pid": process.pid,
         "root": str(root.resolve()),
         "port": 8501,
     }
+    if fingerprint is not None:
+        expected["process_fingerprint"] = fingerprint
+    assert record == expected
 
 
 def test_managed_pinakes_on_port_is_reused_without_duplicate_launch(
