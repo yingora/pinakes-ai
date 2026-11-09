@@ -1,0 +1,39 @@
+name: pinakes-professor
+
+services:
+  pinakes:
+    build:
+      context: .
+    init: true
+    ports:
+      - "127.0.0.1:${PINAKES_PORT:-8501}:8501"
+    environment:
+      PINAKES_CONFIG: /data/app-config.json
+      PINAKES_RUNTIME_ROOT: /data
+      PINAKES_VAULT_PATH: /vault
+      PINAKES_VAULT_KIND: ${PINAKES_VAULT_KIND:-laboratory}
+      PINAKES_OLLAMA_MODEL: ${PINAKES_OLLAMA_MODEL:-qwen3.5:4b}
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      PINAKES_MODEL_CACHE: /models/huggingface
+      HF_HOME: /models/huggingface
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      ANONYMIZED_TELEMETRY: "False"
+      NO_PROXY: localhost,127.0.0.1,host.docker.internal
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - type: bind
+        source: ${PINAKES_VAULT_PATH:?Set PINAKES_VAULT_PATH in .env}
+        target: /vault
+        read_only: true
+      - type: volume
+        source: pinakes_state
+        target: /data
+      - type: volume
+        source: pinakes_models
+        target: /models
+    restart: unless-stopped
+
+volumes:
+  pinakes_state:
+  pinakes_models:

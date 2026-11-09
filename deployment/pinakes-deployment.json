@@ -1,0 +1,109 @@
+{
+  "schema_version": "1",
+  "application": {
+    "name": "Pinakes AI",
+    "version": "0.1.0",
+    "platform": "Windows 10 22H2 or newer",
+    "architecture": "x86_64",
+    "install_launcher": "install-pinakes.bat",
+    "daily_launcher": "Pinakes.bat",
+    "stop_launcher": "Stop-Pinakes.bat",
+    "streamlit_entrypoint": "streamlit_app.py",
+    "local_url": "http://localhost:8501"
+  },
+  "runtime": {
+    "kind": "private_per_install_cpython",
+    "python_version": "3.12.10",
+    "required_python": ">=3.11",
+    "installer_filename": "python-3.12.10-amd64.exe",
+    "download_url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe",
+    "download_size_bytes": 26900000,
+    "install_relative_path": ".pinakes/runtime/python",
+    "managed_environment_relative_path": ".pinakes/runtime/environment",
+    "constraints_file": "deployment/constraints.txt",
+    "global_install": false,
+    "administrator_required": false
+  },
+  "ollama": {
+    "required": true,
+    "expected_version": "current_signed_release_at_install_time",
+    "version_policy": "Use the signed Ollama Windows release capable of pulling the exact configured model; offline bundles freeze their installer version in release metadata.",
+    "local_url": "http://localhost:11434",
+    "installer_filename": "OllamaSetup.exe",
+    "download_url": "https://ollama.com/download/OllamaSetup.exe",
+    "standard_binary_relative_to_local_app_data": "Programs/Ollama/ollama.exe",
+    "standard_model_relative_to_user_profile": ".ollama/models",
+    "administrator_required": false,
+    "setup_download_only": true
+  },
+  "models": {
+    "embedding": {
+      "id": "sentence-transformers/all-MiniLM-L6-v2",
+      "provider": "Hugging Face",
+      "required": true,
+      "download_during_setup": true,
+      "approximate_download_bytes": 100000000
+    },
+    "reranker": {
+      "id": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "provider": "Hugging Face",
+      "required": true,
+      "download_during_setup": true,
+      "approximate_download_bytes": 100000000
+    },
+    "local_llm": {
+      "id": "qwen3.5:4b",
+      "runtime": "Ollama",
+      "required": true,
+      "download_during_setup": true,
+      "approximate_download_bytes": 3400000000,
+      "hosted_fallback": false
+    }
+  },
+  "storage": {
+    "application_state": ".pinakes",
+    "config": ".pinakes/app-config.json",
+    "huggingface_cache": ".pinakes/models/huggingface",
+    "index": ".pinakes/index",
+    "graph": ".pinakes/graph.json",
+    "index_state": ".pinakes/index-state.json",
+    "update_journal": ".pinakes/update-journal.json",
+    "chunks": "output/chunks.json",
+    "startup_log": ".pinakes/logs/pinakes-startup.log",
+    "pid_file": ".pinakes/run/pinakes.pid"
+  },
+  "disk": {
+    "minimum_free_bytes_before_fresh_setup": 12884901888,
+    "base_index_reserve_bytes": 1073741824,
+    "private_runtime_estimate_bytes": 2147483648,
+    "ollama_install_estimate_bytes": 4294967296,
+    "local_llm_reserve_bytes": 4294967296,
+    "huggingface_assets_reserve_bytes": 536870912,
+    "reason": "Conservative allowance for the private Python environment, Ollama binaries, qwen3.5:4b, local embedding/reranker assets, and initial index."
+  },
+  "network": {
+    "setup_contacts": [
+      "www.python.org",
+      "pypi.org and files.pythonhosted.org",
+      "ollama.com and registry.ollama.ai",
+      "huggingface.co"
+    ],
+    "normal_operation_requires_internet": false,
+    "normal_operation_offline_environment": {
+      "PINAKES_OFFLINE": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "HF_HUB_DISABLE_TELEMETRY": "1",
+      "ANONYMIZED_TELEMETRY": "False"
+    }
+  },
+  "bundle": {
+    "optional_root": "deployment/bundle",
+    "python_installer": "deployment/bundle/python-3.12.10-amd64.exe",
+    "ollama_installer": "deployment/bundle/OllamaSetup.exe",
+    "wheelhouse": "deployment/bundle/wheelhouse",
+    "huggingface_cache": "deployment/bundle/models/huggingface",
+    "ollama_model_artifacts": "deployment/bundle/models/ollama",
+    "note": "Large artifacts are not committed. The online installer and future offline release use these same detection points."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "scope": "saved-artifact arithmetic, not inference rerun or semantic adjudication",
+  "audit_date": "2026-10-28",
+  "aggregate_checks": 56,
+  "json_artifacts_parsed": 128,
+  "results": {
+    "C1000": {
+      "mrr": 0.8844086021505376,
+      "final_evidence_recall": 0.4419354838709677,
+      "mean_pre_generation_latency_seconds": 0.5770688691094014
+    },
+    "C1500": {
+      "mrr": 0.8736559139784946,
+      "final_evidence_recall": 0.43387096774193545,
+      "mean_pre_generation_latency_seconds": 0.6505399212207218
+    },
+    "C2000": {
+      "mrr": 0.8696236559139785,
+      "final_evidence_recall": 0.4419354838709677,
+      "mean_pre_generation_latency_seconds": 0.6653149004026394
+    },
+    "C3000": {
+      "mrr": 0.8696236559139785,
+      "final_evidence_recall": 0.4419354838709677,
+      "mean_pre_generation_latency_seconds": 0.6713964705547065
+    },
+    "C4000": {
+      "mrr": 0.8696236559139785,
+      "final_evidence_recall": 0.4419354838709677,
+      "mean_pre_generation_latency_seconds": 0.6724864756829952
+    },
+    "C5000": {
+      "mrr": 0.8696236559139785,
+      "final_evidence_recall": 0.4419354838709677,
+      "mean_pre_generation_latency_seconds": 0.6765932905416574
+    },
+    "F0": {
+      "chunk_proxy_recall": 0.5796178343949044
+    },
+    "F1": {
+      "chunk_proxy_recall": 0.5605095541401274
+    },
+    "F2": {
+      "chunk_proxy_recall": 0.5414012738853503
+    },
+    "census_boundaries": {
+      "SURVIVED_TO_FINAL_EVIDENCE": 66,
+      "CROSSENCODER_DEMOTION": 34,
+      "FUSION_ADMISSION_LOSS": 8,
+      "EVIDENCE_ASSEMBLY_LOSS": 27,
+      "WITHIN_DOCUMENT_SELECTION_FAILURE": 19,
+      "DOCUMENT_RANKING_FAILURE": 3
+    },
+    "c0": {
+      "survivors": 66,
+      "rendered_recall": 0.42038216560509556
+    },
+    "c1": {
+      "survivors": 64,
+      "rendered_recall": 0.40764331210191085
+    },
+    "c2": {
+      "survivors": 63,
+      "rendered_recall": 0.4012738853503185
+    }
+  }
+}

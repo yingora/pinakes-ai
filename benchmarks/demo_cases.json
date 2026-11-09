@@ -1,0 +1,14 @@
+[
+  {
+    "id": "aurora-owner",
+    "query": "Who owns the fictional Aurora project?",
+    "relevant_sources": ["Aurora Project.md"],
+    "relevant_chunk_ids": []
+  },
+  {
+    "id": "aurora-setup",
+    "query": "What is the fictional Aurora calibration setup?",
+    "relevant_sources": ["Aurora Setup.md"],
+    "relevant_chunk_ids": []
+  }
+]
