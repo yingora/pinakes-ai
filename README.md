@@ -8,12 +8,29 @@ Pinakes is an AI/LLM engineering and research prototype with a working local ret
 
 **Start here:** [three-minute fictional demo](docs/DEMO.md) · [validation](docs/VALIDATION.md) · [research results](docs/RESEARCH-RESULTS.md) · [license](LICENSE)
 
-## What this project demonstrates
+## Problem and approach
 
-- Original-source citation spans that survive front matter removal, block splitting and bounded context construction.
-- Dense/lexical rank fusion and local reranking behind a reusable application service, with scoped resources and incremental recovery.
-- Explicit separation of retrieval, rendered evidence, generation and semantic evaluation, including documented negative experiments.
-- Reproducible synthetic fixtures, Windows/Linux CI and local deployment without a hosted inference dependency.
+Research knowledge is often distributed across Markdown notes. A useful assistant must retrieve the right evidence, preserve its original location, and make unsupported answers inspectable rather than simply generate plausible text. Pinakes explores a local-first RAG approach to this problem using synthetic research notes.
+
+## Project contributions
+
+- **Retrieval and ranking:** dense and BM25 retrieval, reciprocal-rank fusion, bounded document-link expansion and cross-encoder reranking.
+- **Evidence provenance:** heading-aware parsing and source-line mapping, with citation labels tied to the evidence actually supplied to the model.
+- **Engineering reliability:** incremental indexing, interruption recovery, a reusable application service, local deployment and cross-platform regression tests.
+- **Experimental analysis:** comparison of chunking, candidate fusion, evidence retention and reranking interventions, including negative results and their limitations.
+
+## Evaluation at a glance
+
+| Evaluation | Recorded result | What it establishes |
+| --- | --- | --- |
+| Showcase regression suite (2026-11-09) | 693 passed / 10 skipped on Ubuntu; 703 passed on Windows | Engineering regression coverage, not answer accuracy |
+| Fictional end-to-end smoke | Correct owner with original source lines; abstention on an unsupported serial-number question | Two illustrative cases, not a quality benchmark |
+| Historical synthetic retrieval experiment | MRR 0.8696 at the 2000/250 character setting | Corpus-specific baseline, not a score for the showcase |
+| Historical rendered-evidence audit | 66/157 targets retained (42.04%) | Evidence can be lost between retrieval and generation |
+
+**Research takeaway:** retrieving relevant candidates is not enough. What reaches the final model context must be measured separately. In the historical experiments, quota-based fusion and need-aware reranking did not improve the recorded target-retention results.
+
+See [validation](docs/VALIDATION.md) for the dated showcase checks, [research results](docs/RESEARCH-RESULTS.md) for metric definitions and negative experiments, and [the fictional demo](docs/DEMO.md) for a reproducible walkthrough. A fresh held-out quality evaluation of the current showcase remains future work.
 
 ## System architecture
 
