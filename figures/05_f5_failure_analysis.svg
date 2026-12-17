@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="909.792pt" height="529.74pt" viewBox="0 0 909.792 529.74" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>F5: where required facts were lost between evidence and answer</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>F5: where required facts were lost between evidence and answer</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Pinakes P3 Matplotlib script</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 529.74 
+L 909.792 529.74 
+L 909.792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 40.360032 217.08 
+L 233.044128 217.08 
+Q 245.418336 217.08 245.418336 211.41 
+L 245.418336 119.07 
+Q 245.418336 113.4 233.044128 113.4 
+L 40.360032 113.4 
+Q 27.985824 113.4 27.985824 119.07 
+L 27.985824 211.41 
+Q 27.985824 217.08 40.360032 217.08 
+z
+" clip-path="url(#p94f59ba4fe)" style="fill: #ffffff; stroke: #18334d; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 336.457152 217.08 
+L 546.818688 217.08 
+Q 559.192896 217.08 559.192896 211.41 
+L 559.192896 119.07 
+Q 559.192896 113.4 546.818688 113.4 
+L 336.457152 113.4 
+Q 324.082944 113.4 324.082944 119.07 
+L 324.082944 211.41 
+Q 324.082944 217.08 336.457152 217.08 
+z
+" clip-path="url(#p94f59ba4fe)" style="fill: #ffffff; stroke: #007e80; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 654.651072 217.08 
+L 865.012608 217.08 
+Q 877.386816 217.08 877.386816 211.41 
+L 877.386816 119.07 
+Q 877.386816 113.4 865.012608 113.4 
+L 654.651072 113.4 
+Q 642.276864 113.4 642.276864 119.07 
+L 642.276864 211.41 
+Q 642.276864 217.08 654.651072 217.08 
+z
+" clip-path="url(#p94f59ba4fe)" style="fill: #ffffff; stroke: #18334d; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 244.762229 165.24 
+Q 282.537588 165.24 318.803602 165.24 
+" clip-path="url(#p94f59ba4fe)" style="fill: none; stroke: #60748a; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 313.603602 162.64 
+L 318.803602 165.24 
+L 313.603602 167.84 
+z
+" clip-path="url(#p94f59ba4fe)" style="fill: #60748a; stroke: #60748a; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 558.542589 165.24 
+Q 598.526537 165.24 637.00114 165.24 
+" clip-path="url(#p94f59ba4fe)" style="fill: none; stroke: #60748a; stroke-width: 1.35; stroke-linecap: round"/>
+    <path d="M 631.80114 162.64 
+L 637.00114 165.24 
+L 631.80114 167.84 
+z
+" clip-path="url(#p94f59ba4fe)" style="fill: #60748a; stroke: #60748a; stroke-width: 1.35; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18334d" x="47.431008" y="135.528281" transform="rotate(-0 47.431008 135.528281)">Reference facts</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(47.431008 156.638437)">102 required facts. Frozen</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(47.431008 170.115781)">source-only reference.</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007e80" x="343.528128" y="135.528281" transform="rotate(-0 343.528128 135.528281)">Complete transmitted support</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(343.528128 156.638437)">76/102 facts supported. No</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(343.528128 170.115781)">selected-to-transmitted source-</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(343.528128 183.593125)">text loss observed.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18334d" x="661.722048" y="135.528281" transform="rotate(-0 661.722048 135.528281)">Complete answers</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(661.722048 156.638437)">61/102 facts answered with</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(661.722048 170.115781)">required qualifiers.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #60748a" x="286.96032" y="242.19" transform="rotate(-0 286.96032 242.19)">26 lack complete evidence</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #c76c35" x="622.83168" y="242.19" transform="rotate(-0 622.83168 242.19)">15 supported but incomplete in answer</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 60.48 367.74 
+L 849.312 367.74 
+L 849.312 281.34 
+L 60.48 281.34 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 60.48 351.324 
+L 532.232471 351.324 
+L 532.232471 297.756 
+L 60.48 297.756 
+z
+" clip-path="url(#ped2f89740f)" style="fill: #18334d"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 532.232471 351.324 
+L 648.237176 351.324 
+L 648.237176 297.756 
+L 532.232471 297.756 
+z
+" clip-path="url(#ped2f89740f)" style="fill: #c76c35"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 648.237176 351.324 
+L 849.312 351.324 
+L 849.312 297.756 
+L 648.237176 297.756 
+z
+" clip-path="url(#ped2f89740f)" style="fill: #cad5df"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mdfb37ddff2" d="M 0 0 
+L 0 3.5 
+" style="stroke: #203346; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mdfb37ddff2" x="60.48" y="367.74" style="fill: #203346; stroke: #203346; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203346" x="60.48" y="383.098281" transform="rotate(-0 60.48 383.098281)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mdfb37ddff2" x="261.554824" y="367.74" style="fill: #203346; stroke: #203346; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203346" x="261.554824" y="383.098281" transform="rotate(-0 261.554824 383.098281)">26</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mdfb37ddff2" x="454.896" y="367.74" style="fill: #203346; stroke: #203346; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203346" x="454.896" y="383.098281" transform="rotate(-0 454.896 383.098281)">51</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mdfb37ddff2" x="648.237176" y="367.74" style="fill: #203346; stroke: #203346; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203346" x="648.237176" y="383.098281" transform="rotate(-0 648.237176 383.098281)">76</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mdfb37ddff2" x="849.312" y="367.74" style="fill: #203346; stroke: #203346; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203346" x="849.312" y="383.098281" transform="rotate(-0 849.312 383.098281)">102</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #203346" x="454.896" y="397.744219" transform="rotate(-0 454.896 397.744219)">Required facts (count; denominator 102)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_11">
+    <path d="M 60.48 367.74 
+L 849.312 367.74 
+" style="fill: none; stroke: #dce5ec; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(252.610923 321.700469)">Complete answer</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(275.587485 332.898281)">61 / 102</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(554.325449 316.101562)">Supported but</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(562.321542 327.299375)">incomplete</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(569.466074 338.497187)">15 / 102</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(692.770682 321.700469)">No complete evidence</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #203346" transform="translate(728.005838 332.898281)">26 / 102</text>
+   </g>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18334d" x="22.464" y="28.916719" transform="rotate(-0 22.464 28.916719)">F5: where required facts were lost between evidence and answer</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #60748a" x="22.464" y="51.794344" transform="rotate(-0 22.464 51.794344)">Eight internal held-out questions, researcher-led / AI-assisted review. This is observed set accounting, not hidden-model causality.</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ae3b50" x="60.48" y="448.74" transform="rotate(-0 60.48 448.74)">Seven critical issue groups are a separate zero-tolerance gate; they are not added to the 41 incompletely answered facts.</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #60748a" transform="translate(22.464 502.778672)">F5: all seven quality gates FAIL; critical reliability FAIL. Zero unresolved reviewed materiality items does not mean zero errors.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #60748a" transform="translate(22.464 514.908281)">All 61 complete answers had complete evidence: 41 incomplete facts = 26 without complete evidence + 15 with complete evidence.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p94f59ba4fe">
+   <rect x="12.96" y="76.14" width="883.872" height="405"/>
+  </clipPath>
+  <clipPath id="ped2f89740f">
+   <rect x="60.48" y="281.34" width="788.832" height="86.4"/>
+  </clipPath>
+ </defs>
+</svg>

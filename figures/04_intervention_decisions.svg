@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="909.792pt" height="617.0688pt" viewBox="0 0 909.792 617.0688" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Research decisions: retained and rejected interventions</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Research decisions: retained and rejected interventions</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Pinakes P3 Matplotlib script</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 617.0688 
+L 909.792 617.0688 
+L 909.792 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.869696 228.7008 
+L 416.005632 228.7008 
+Q 428.37984 228.7008 428.37984 222.048 
+L 428.37984 149.3424 
+Q 428.37984 142.6896 416.005632 142.6896 
+L 28.869696 142.6896 
+Q 16.495488 142.6896 16.495488 149.3424 
+L 16.495488 222.048 
+Q 16.495488 228.7008 28.869696 228.7008 
+z
+" clip-path="url(#pb19cf6eb1a)" style="fill: #f1f8f7; stroke: #007e80; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 28.869696 323.7408 
+L 416.005632 323.7408 
+Q 428.37984 323.7408 428.37984 317.088 
+L 428.37984 244.3824 
+Q 428.37984 237.7296 416.005632 237.7296 
+L 28.869696 237.7296 
+Q 16.495488 237.7296 16.495488 244.3824 
+L 16.495488 317.088 
+Q 16.495488 323.7408 28.869696 323.7408 
+z
+" clip-path="url(#pb19cf6eb1a)" style="fill: #f1f8f7; stroke: #007e80; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 28.869696 418.7808 
+L 416.005632 418.7808 
+Q 428.37984 418.7808 428.37984 412.128 
+L 428.37984 339.4224 
+Q 428.37984 332.7696 416.005632 332.7696 
+L 28.869696 332.7696 
+Q 16.495488 332.7696 16.495488 339.4224 
+L 16.495488 412.128 
+Q 16.495488 418.7808 28.869696 418.7808 
+z
+" clip-path="url(#pb19cf6eb1a)" style="fill: #f1f8f7; stroke: #007e80; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 28.869696 513.8208 
+L 416.005632 513.8208 
+Q 428.37984 513.8208 428.37984 507.168 
+L 428.37984 434.4624 
+Q 428.37984 427.8096 416.005632 427.8096 
+L 28.869696 427.8096 
+Q 16.495488 427.8096 16.495488 434.4624 
+L 16.495488 507.168 
+Q 16.495488 513.8208 28.869696 513.8208 
+z
+" clip-path="url(#pb19cf6eb1a)" style="fill: #f1f8f7; stroke: #007e80; stroke-width: 1.35; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007e80" x="26.21808" y="106.0992" transform="rotate(-0 26.21808 106.0992)">RETAINED IN EXPLICIT U7</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="106.0992" transform="rotate(-0 485.83152 106.0992)">REJECTED / DISABLED PROMOTIONS</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007e80" x="35.940672" y="167.204681" transform="rotate(-0 35.940672 167.204681)">Literal metadata scope</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="35.940672" y="192.105637" transform="rotate(-0 35.940672 192.105637)">Original constraints; no silent widening.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007e80" x="35.940672" y="262.244681" transform="rotate(-0 35.940672 262.244681)">Bounded 5/10 evidence budget</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="35.940672" y="287.145637" transform="rotate(-0 35.940672 287.145637)">Rule-based intent; unchanged character guard.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007e80" x="35.940672" y="357.284681" transform="rotate(-0 35.940672 357.284681)">Combined structure + original text</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="35.940672" y="382.185637" transform="rotate(-0 35.940672 382.185637)">Sections and explicit actor/time; no added labels.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007e80" x="35.940672" y="452.324681" transform="rotate(-0 35.940672 452.324681)">Exact query identity + compaction</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="35.940672" y="477.225638" transform="rotate(-0 35.940672 477.225638)">Source-bound identity; no source text removed.</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="171.025575" transform="rotate(-0 485.83152 171.025575)">Coverage / grounded prompt</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="188.4753" transform="rotate(-0 485.83152 188.4753)">No consistent gain; new errors or lower uncertainty coverage.</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="220.921575" transform="rotate(-0 485.83152 220.921575)">Guard / source-append correction</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="238.3713" transform="rotate(-0 485.83152 238.3713)">More delivered facts did not fix raw errors or applicability.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="270.817575" transform="rotate(-0 485.83152 270.817575)">Labels / enumeration expansion</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="288.2673" transform="rotate(-0 485.83152 288.2673)">Not promoted after errors or evidence displacement.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="320.713575" transform="rotate(-0 485.83152 320.713575)">Semantic KG</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="338.1633" transform="rotate(-0 485.83152 338.1633)">Evidence +1 fact; answer recall −2 facts on teacher cases.</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="370.609575" transform="rotate(-0 485.83152 370.609575)">Planner / conservative controller</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="388.0593" transform="rotate(-0 485.83152 388.0593)">Same answers or zero new evidence; 8/21 over-rejections.</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="420.505575" transform="rotate(-0 485.83152 420.505575)">Semantic verifier</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="437.9553" transform="rotate(-0 485.83152 437.9553)">No acceptable semantic batches; accuracy not estimable.</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="470.401575" transform="rotate(-0 485.83152 470.401575)">Constrained rewriting</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="487.8513" transform="rotate(-0 485.83152 487.8513)">Initial source loss; final no validated net gain; no answers.</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c76c35" x="485.83152" y="520.297575" transform="rotate(-0 485.83152 520.297575)">9B replacement</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #203346" x="485.83152" y="537.7473" transform="rotate(-0 485.83152 537.7473)">Same evidence did not establish overall reliability superiority.</text>
+   </g>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #18334d" x="22.464" y="28.916719" transform="rotate(-0 22.464 28.916719)">Research decisions: retained and rejected interventions</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #60748a" x="22.464" y="57.129544" transform="rotate(-0 22.464 57.129544)">Implemented interfaces remain available. Retained research choices do not automatically become ordinary application defaults.</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #60748a" x="22.464" y="602.237081" transform="rotate(-0 22.464 602.237081)">Each finding belongs to its own controlled/diagnostic protocol. No claim that all KG, verification, rewriting or larger models are ineffective.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb19cf6eb1a">
+   <rect x="12.96" y="87.0912" width="883.872" height="475.2"/>
+  </clipPath>
+ </defs>
+</svg>
