@@ -1,0 +1,364 @@
+{
+  "schema": "pinakes-p3-figures-v1",
+  "source_csv": "docs/research-evidence/aggregate_results.csv",
+  "source_csv_sha256": "3298d5edcab6057b3c87ea79d00ff1fc5cb898e2127849ca22dc0087686c2f7d",
+  "matplotlib_version": "3.10.8",
+  "font": "DejaVu Sans",
+  "historical_measurements_only": true,
+  "inference_or_benchmark_runs": 0,
+  "figures": [
+    {
+      "id": "01_project_evolution",
+      "title": "Project evolution: one research history, distinct deliverables",
+      "caption": "Minimal/Full, Unified research, existing public application and the documentation proposal are separate version/evidence scopes.",
+      "source_result_ids": [],
+      "data": {
+        "public_tree_has_unified": false,
+        "application_source_exported": false
+      },
+      "files": [
+        {
+          "path": "figures/01_project_evolution.png",
+          "sha256": "aca17340a9b0fa3d1caad528fde0fe2dc59c65fbd0166ef771da2a932fe50d4e",
+          "bytes": 309446
+        },
+        {
+          "path": "figures/01_project_evolution.svg",
+          "sha256": "78583318caf4bda25fb56db7b8e246149883a2d43b30e8417c716c8dcdf7c93f",
+          "bytes": 14935
+        },
+        {
+          "path": "figures/01_project_evolution.pdf",
+          "sha256": "77a1906bae51b7800007e735868ba307d3fa0a75f625d10550010b339f979bc4",
+          "bytes": 31500
+        }
+      ],
+      "measurement_origin": "HISTORICAL; NOT_P3_RUNTIME_VALIDATION"
+    },
+    {
+      "id": "02_unified_architecture",
+      "title": "Unified architecture: the retained U7 research profile",
+      "caption": "Explicit U7 selection and transport are distinguished from ordinary defaults and disabled research interfaces.",
+      "source_result_ids": [
+        "Q367",
+        "Q368",
+        "Q370",
+        "Q371",
+        "Q372"
+      ],
+      "data": {
+        "profile": {
+          "retrieval_mode": "metadata_dense",
+          "budget_policy": "adaptive_intent",
+          "structure_policy": "combined",
+          "entity_mode": "query",
+          "capacity_policy": "compact_on_overflow",
+          "kg_mode": "off",
+          "verification_mode": "off",
+          "rewrite_mode": "off"
+        }
+      },
+      "files": [
+        {
+          "path": "figures/02_unified_architecture.png",
+          "sha256": "27a90b8788ead7214e7c2f150868a92a73e66cb35fbc6278153843e70d407894",
+          "bytes": 301219
+        },
+        {
+          "path": "figures/02_unified_architecture.svg",
+          "sha256": "afa58f42ab77e946903216409811002ae9995690620ea6083be147deadfe2dd3",
+          "bytes": 14997
+        },
+        {
+          "path": "figures/02_unified_architecture.pdf",
+          "sha256": "2b37cd9b119f2d25c40d3873eba7055fcb628c54bf4d5eb248da66e38d0e8276",
+          "bytes": 31528
+        }
+      ],
+      "measurement_origin": "HISTORICAL; NOT_P3_RUNTIME_VALIDATION"
+    },
+    {
+      "id": "03_development_results",
+      "title": "U0–U7 development: coverage gains with important boundaries",
+      "caption": "U0–U7 fact coverage records with U1 N/A and the rejected U5 delivered intervention separated; no cross-rubric precision chart.",
+      "source_result_ids": [
+        "Q019",
+        "Q025",
+        "Q031",
+        "Q049",
+        "Q067",
+        "Q079",
+        "Q020",
+        "Q026",
+        "Q032",
+        "Q050",
+        "Q068",
+        "Q080",
+        "Q056",
+        "Q055",
+        "Q061"
+      ],
+      "data": {
+        "native_stages": [
+          "U0",
+          "U2",
+          "U3",
+          "U4",
+          "U6",
+          "U7"
+        ],
+        "required": [
+          [
+            32,
+            90
+          ],
+          [
+            46,
+            90
+          ],
+          [
+            46,
+            90
+          ],
+          [
+            54,
+            90
+          ],
+          [
+            63,
+            90
+          ],
+          [
+            63,
+            90
+          ]
+        ],
+        "evidence": [
+          [
+            39,
+            90
+          ],
+          [
+            52,
+            90
+          ],
+          [
+            52,
+            90
+          ],
+          [
+            63,
+            90
+          ],
+          [
+            74,
+            90
+          ],
+          [
+            74,
+            90
+          ]
+        ],
+        "reviewed_U4_E": [
+          65,
+          90
+        ],
+        "U5_raw_delivered": [
+          [
+            54,
+            90
+          ],
+          [
+            61,
+            90
+          ]
+        ]
+      },
+      "files": [
+        {
+          "path": "figures/03_development_results.png",
+          "sha256": "312f32cd63aa9db34139556fe91a474cf81365344c53a43492fdba8c0fa9247c",
+          "bytes": 243740
+        },
+        {
+          "path": "figures/03_development_results.svg",
+          "sha256": "5f57f0f8746ab5a0e087db9eceab4092f8cf03e39f9b6ed13d438ff926d4e96c",
+          "bytes": 21667
+        },
+        {
+          "path": "figures/03_development_results.pdf",
+          "sha256": "4114cb54da807ad6871060fef14a7c9171d357f3303d097ce1fff867152edeb1",
+          "bytes": 28737
+        }
+      ],
+      "measurement_origin": "HISTORICAL; NOT_P3_RUNTIME_VALIDATION"
+    },
+    {
+      "id": "04_intervention_decisions",
+      "title": "Research decisions: retained and rejected interventions",
+      "caption": "Retention/disabled matrix preserves negative experiments without conflating different interventions or treating availability as deployment.",
+      "source_result_ids": [
+        "Q025",
+        "Q067",
+        "Q079",
+        "Q085",
+        "Q086",
+        "Q109",
+        "Q310",
+        "Q359",
+        "Q361",
+        "Q366",
+        "Q193"
+      ],
+      "data": {
+        "retained": [
+          "Literal metadata scope",
+          "Bounded 5/10 evidence budget",
+          "Combined structure + original text",
+          "Exact query identity + compaction"
+        ],
+        "rejected": [
+          "Coverage / grounded prompt",
+          "Guard / source-append correction",
+          "Labels / enumeration expansion",
+          "Semantic KG",
+          "Planner / conservative controller",
+          "Semantic verifier",
+          "Constrained rewriting",
+          "9B replacement"
+        ]
+      },
+      "files": [
+        {
+          "path": "figures/04_intervention_decisions.png",
+          "sha256": "876467f3aa40d8284b8b786b9bcf8690138289367eb5a411b4ac2575f56b230c",
+          "bytes": 368434
+        },
+        {
+          "path": "figures/04_intervention_decisions.svg",
+          "sha256": "fdc5e888a3bc3790147dc27d0b1a63525e476188680ead16638555e8b16576d4",
+          "bytes": 10580
+        },
+        {
+          "path": "figures/04_intervention_decisions.pdf",
+          "sha256": "62ca628173c5b9df5874e626624f28894017d914c22f5299d1784c4404f95ad8",
+          "bytes": 31164
+        }
+      ],
+      "measurement_origin": "HISTORICAL; NOT_P3_RUNTIME_VALIDATION"
+    },
+    {
+      "id": "05_f5_failure_analysis",
+      "title": "F5: where required facts were lost between evidence and answer",
+      "caption": "Exact F5 fact-set partition; critical groups remain a separate failed gate and no internal causal mechanism is asserted.",
+      "source_result_ids": [
+        "Q283",
+        "Q284",
+        "Q285",
+        "Q286",
+        "Q288",
+        "Q281",
+        "Q399"
+      ],
+      "data": {
+        "required": 102,
+        "complete_evidence": 76,
+        "complete_answer": 61,
+        "without_complete_evidence": 26,
+        "supported_incomplete": 15,
+        "critical_groups": 7
+      },
+      "files": [
+        {
+          "path": "figures/05_f5_failure_analysis.png",
+          "sha256": "dea06b037de049d45c4bc1ee5f54f5af74c74e79c111d3f4052608f370f17da5",
+          "bytes": 268324
+        },
+        {
+          "path": "figures/05_f5_failure_analysis.svg",
+          "sha256": "de03ab7184d317e74aa334cfbb063c160df4813a08e142b90bbd2ff4350c141f",
+          "bytes": 11779
+        },
+        {
+          "path": "figures/05_f5_failure_analysis.pdf",
+          "sha256": "1b4974d65b3898065f2b492ea367a44e808614e54b9ca9eb3083feb700d3a3a4",
+          "bytes": 28528
+        }
+      ],
+      "measurement_origin": "HISTORICAL; NOT_P3_RUNTIME_VALIDATION"
+    },
+    {
+      "id": "06_exploratory_ab",
+      "title": "Post-delivery A/B: exploratory whole-profile comparison",
+      "caption": "Runtime success, shared-success ordinal ratings and pair outcomes are separate; the block is not erased or assigned a semantic zero.",
+      "source_result_ids": [
+        "Q323",
+        "Q333",
+        "Q324",
+        "Q334",
+        "Q332",
+        "Q342",
+        "Q349",
+        "Q350",
+        "Q351",
+        "Q352",
+        "Q344",
+        "Q345"
+      ],
+      "data": {
+        "success_A": [
+          14,
+          14
+        ],
+        "success_B": [
+          13,
+          14
+        ],
+        "common_pair_ratings": [
+          [
+            23,
+            13
+          ],
+          [
+            29,
+            13
+          ]
+        ],
+        "all_success_ratings": [
+          [
+            25,
+            14
+          ],
+          [
+            29,
+            13
+          ]
+        ],
+        "pair_outcomes": {
+          "A wins": 0,
+          "B wins": 6,
+          "Ties": 7,
+          "Indeterminate": 1
+        }
+      },
+      "files": [
+        {
+          "path": "figures/06_exploratory_ab.png",
+          "sha256": "1dbe53d97b8f72e1891e126f1683b64b2d30f1ae6c0e54645f0eae204426415a",
+          "bytes": 253084
+        },
+        {
+          "path": "figures/06_exploratory_ab.svg",
+          "sha256": "ad6162abaa43eef3af3c76bf76df9331a38cc4fde89cec956778098daafeb21f",
+          "bytes": 21399
+        },
+        {
+          "path": "figures/06_exploratory_ab.pdf",
+          "sha256": "564181032060e68ec88b9ad8feafed089d1080006321b25215ba4748abf6528b",
+          "bytes": 30873
+        }
+      ],
+      "measurement_origin": "HISTORICAL; NOT_P3_RUNTIME_VALIDATION"
+    }
+  ]
+}
